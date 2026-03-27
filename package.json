@@ -1,0 +1,25 @@
+{
+  "name": "docker-api",
+  "version": "1.0.0",
+  "description": "A simple Node.js API containerized using Docker.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shreya-mishra325/docker-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shreya-mishra325/docker-api/issues"
+  },
+  "homepage": "https://github.com/shreya-mishra325/docker-api#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
